@@ -1,0 +1,31 @@
+/*
+ * Original Ghidra file: Decompiled/Original_EXE/Functions/140003590_FUN_140003590.c
+ * Original address:     0x140003590
+ * Original function:    FUN_140003590
+ * Decompiled size:      182 bytes, 11 lines
+ * Classification:       tiny accessor / stub
+ * Standard facility:    Tiny CRT/STL accessor (body < 300 bytes in the decompilation)
+ * Fidelity:             reference-only
+ * Notes:                Body is a few lines in Ghidra. The observable return is reproduced in the clean version where it is unambiguous; otherwise it is a documented placeholder — see the file.
+ * Decompiled signature: void FUN_140003590(void)
+ * EXCLUDED-FILE REFERENCES:
+ *   - called by excluded Original_EXE/Functions/140001540_FUN_140001540.c (0x140001540) — the excluded caller is NOT implemented here
+ *
+ * This file is a clean C++17 rewrite. Ghidra pseudo-C was NOT copied
+ * verbatim. No Ghidra pseudo-types or compiler-internal globals
+ * REFERENCE-ONLY: see Fidelity above. Do not treat the placeholder
+ * implementation below as the original logic.
+ */
+
+// REFERENCE-ONLY — see the header comment.
+// The exact behaviour of this function (0x140003590) cannot be faithfully
+// recovered from the Ghidra decompilation alone: no symbol, no
+// recoverable standard identity, and the pseudo-C uses compiler
+// internals (inlined helpers, compiler-internal globals, exception frames).
+// This file therefore does NOT invent the original logic.
+// It preserves the signature in the header comment only, and
+// provides no working implementation. Replace it only after
+// manual symbol / call-graph review of the original binary.
+namespace svchron::rebuild::f140003590 {
+// No implementation: behaviour not faithfully recoverable.
+}  // namespace svchron::rebuild::f140003590

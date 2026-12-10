@@ -1,0 +1,26 @@
+classification
+C++ operator new/delete: 21
+CRT entry: 1
+CRT-internal _acrt_*: 64
+CRT-internal named: 15
+STL allocation-failure helper: 1
+STL growth / length-check helper: 62
+exception/unwind: 8
+known-standard: 12
+locale/thread-data: 12
+named-C-stdlib: 14
+statically-linked library — Windows Filtering Platform: 2
+statically-linked library — Winsock: 3
+statically-linked library — module loading: 3
+std::wstring / std::vector growth helper: 12
+string/memory helper: 4
+thunk: 21
+tiny accessor / stub: 413
+unnamed FUN_ — CRT/STL/library (unidentified): 1210
+
+fidelity
+faithful: 123
+reference-only: 1653
+toolchain: 102
+
+total written: 1878

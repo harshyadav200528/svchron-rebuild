@@ -1,0 +1,25 @@
+/*
+ * Original Ghidra file: Decompiled/Original_EXE/Functions/14000f5e8___acrt_locale_free_numeric.c
+ * Original address:     0x14000f5e8
+ * Original function:    __acrt_locale_free_numeric
+ * Decompiled size:      919 bytes, 32 lines
+ * Classification:       CRT-internal _acrt_*
+ * Standard facility:    MSVC CRT internal (__acrt_locale_free_numeric)
+ * Fidelity:             toolchain
+ * Notes:                Compiler/CRT-generated internal. Supplied by the MSVC CRT in a normal build; this file is a documented thin wrapper, not hand-written application logic.
+ * Decompiled signature: void __acrt_locale_free_numeric(undefined8 *param_1)
+ * EXCLUDED-FILE REFERENCES: none found in the decompiled body, and no excluded file calls this function.
+ *
+ * This file is a clean C++17 rewrite. Ghidra pseudo-C was NOT copied
+ * verbatim. No Ghidra pseudo-types or compiler-internal globals
+ */
+
+// Toolchain-supplied function: __acrt_locale_free_numeric (MSVC CRT internal (__acrt_locale_free_numeric)).
+// In a normal MSVC build this is provided by the compiler / CRT.
+// This file documents that role and provides no invented logic.
+// It is intentionally a minimal, safe placeholder: it does nothing
+// on its own, and must not be linked as a replacement for the CRT.
+namespace svchron::rebuild::f14000f5e8 {
+// Documented toolchain-supplied facility; see the header comment.
+inline void toolchain_supplied_note() {}
+}  // namespace svchron::rebuild::f14000f5e8
